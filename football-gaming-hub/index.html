@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FootballX | Ultimate Football Gaming Experience</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Exo+2:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-futbol"></i>
+                <span>FootballX</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#games" class="nav-link">Games</a>
+                <a href="#blog" class="nav-link">News</a>
+                <a href="#leaderboards" class="nav-link">Leaderboards</a>
+                <a href="#account" class="nav-link nav-cta">My Account</a>
+            </nav>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">THE ULTIMATE FOOTBALL GAMING EXPERIENCE</h1>
+                    <p class="hero-subtitle">Play amazing football games, compete with players worldwide, and earn rewards!</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#games" class="btn btn-primary">
+                            <i class="fas fa-play"></i> Play Games
+                        </a>
+                        <a href="#leaderboards" class="btn btn-secondary">
+                            <i class="fas fa-trophy"></i> View Leaderboards
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">15K+</div>
+                            <div class="stat-label">Active Players</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">5</div>
+                            <div class="stat-label">Games</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">500K+</div>
+                            <div class="stat-label">Matches Played</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="floating-player">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Games Preview -->
+            <div class="featured-games">
+                <h2 class="section-title">Featured Games</h2>
+                <div class="games-scroll">
+                    <div class="game-preview">
+                        <div class="preview-image" style="background-color: #4e54c8;">
+                            <i class="fas fa-futbol"></i>
+                        </div>
+                        <h3>Penalty Shootout</h3>
+                    </div>
+                    <div class="game-preview">
+                        <div class="preview-image" style="background-color: #ff6b6b;">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>eFootball Challenge</h3>
+                    </div>
+                    <div class="game-preview">
+                        <div class="preview-image" style="background-color: #ff9ff3;">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>World Cup 2026</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latest News Preview -->
+            <div class="news-preview">
+                <h2 class="section-title">Latest News</h2>
+                <div class="news-scroll">
+                    <div class="news-item">
+                        <h3>New Tournament Starting Next Week!</h3>
+                        <p>Join our weekly tournament with amazing prizes.</p>
+                        <a href="#blog">Read More</a>
+                    </div>
+                    <div class="news-item">
+                        <h3>Penalty Game Updated</h3>
+                        <p>Improved graphics and new challenges added.</p>
+                        <a href="#blog">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games Section -->
+        <section id="games" class="section">
+            <h2 class="section-title">Our Football Games</h2>
+            <p class="section-subtitle">Choose from our collection of exciting football games</p>
+            
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #4e54c8, #8f94fb);">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <div class="game-content">
+                        <h3 class="game-title">Penalty Shootout</h3>
+                        <p class="game-desc">Test your precision in this exciting penalty challenge against the world's best goalkeepers.</p>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <a href="#penalty" class="game-play">Play Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #ff6b6b, #ff8e8e);">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="game-content">
+                        <h3 class="game-title">eFootball Challenge</h3>
+                        <p class="game-desc">Compete in fast-paced football matches against AI opponents with realistic physics.</p>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <a href="#" class="game-play">Coming Soon</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #ff9ff3, #fd79a8);">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="game-content">
+                        <h3 class="game-title">World Cup 2026</h3>
+                        <p class="game-desc">Experience the excitement of the upcoming World Cup tournament with your favorite teams.</p>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <a href="#" class="game-play">Coming Soon</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #00b894, #00cec9);">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <div class="game-content">
+                        <h3 class="game-title">Skills Challenge</h3>
+                        <p class="game-desc">Test your dribbling skills through obstacle courses and skill challenges.</p>
+                        <div class="game-meta">
+                            <div class="game-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <a href="#" class="game-play">Coming Soon</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="section">
+            <h2 class="section-title">Football News & Updates</h2>
+            <p class="section-subtitle">Stay updated with the latest football news and game updates</p>
+            
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #6c5ce7, #a29bfe);">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-date">June 15, 2023 | Update</div>
+                        <h3 class="blog-title">eFootball 2024 Update Released</h3>
+                        <p class="blog-excerpt">The latest eFootball 2024 update brings new players, improved gameplay mechanics, and updated team rosters. Download now to experience the changes!</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #fdcb6e, #ffeaa7);">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-date">May 28, 2023 | News</div>
+                        <h3 class="blog-title">World Cup 2026 Qualifiers Begin</h3>
+                        <p class="blog-excerpt">The qualification matches for World Cup 2026 have officially begun. Follow our coverage for the latest scores and standings.</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #e17055, #fab1a0);">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-date">May 15, 2023 | Update</div>
+                        <h3 class="blog-title">New Penalty Shootout Mode Added</h3>
+                        <p class="blog-excerpt">We've just added a new penalty shootout game mode! Test your skills against the goalkeeper and earn coins for each goal scored.</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #00cec9, #81ecec);">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-date">April 30, 2023 | Tournament</div>
+                        <h3 class="blog-title">Summer Tournament Announcement</h3>
+                        <p class="blog-excerpt">Join our summer tournament starting next month! Compete against players worldwide for a chance to win exclusive rewards.</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #a29bfe, #dfe6e9);">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-date">April 18, 2023 | News</div>
+                        <h3 class="blog-title">Mobile Version Coming Soon</h3>
+                        <p class="blog-excerpt">We're excited to announce that a mobile version of Football Arena will be released later this year. Stay tuned for more details!</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image" style="background: linear-gradient(135deg, #fd79a8, #fdcb6e);">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-date">April 5, 2023 | Update</div>
+                        <h3 class="blog-title">Community Challenges Launched</h3>
+                        <p class="blog-excerpt">New weekly community challenges are now available. Complete special objectives to earn bonus coins and exclusive items.</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leaderboards Section -->
+        <section id="leaderboards" class="section">
+            <h2 class="section-title">Global Leaderboards</h2>
+            <p class="section-subtitle">See how you rank against other players worldwide</p>
+            
+            <div class="leaderboard-container">
+                <div class="leaderboard-tabs">
+                    <button class="tab-btn active">Global</button>
+                    <button class="tab-btn">Weekly</button>
+                    <button class="tab-btn">Friends</button>
+                </div>
+                
+                <table class="leaderboard-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Player</th>
+                            <th>Score</th>
+                            <th>Coins</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="top-1">
+                            <td class="rank">1</td>
+                            <td>Player_Elite</td>
+                            <td>9,850</td>
+                            <td>12,450</td>
+                        </tr>
+                        <tr class="top-2">
+                            <td class="rank">2</td>
+                            <td>GoalMaster</td>
+                            <td>9,230</td>
+                            <td>10,870</td>
+                        </tr>
+                        <tr class="top-3">
+                            <td class="rank">3</td>
+                            <td>SuperStriker</td>
+                            <td>8,950</td>
+                            <td>9,650</td>
+                        </tr>
+                        <tr>
+                            <td class="rank">4</td>
+                            <td>FootyKing</td>
+                            <td>8,120</td>
+                            <td>8,740</td>
+                        </tr>
+                        <tr>
+                            <td class="rank">5</td>
+                            <td>NetBuster</td>
+                            <td>7,890</td>
+                            <td>7,980</td>
+                        </tr>
+                        <tr>
+                            <td class="rank">6</td>
+                            <td>DribbleWizard</td>
+                            <td>7,650</td>
+                            <td>7,540</td>
+                        </tr>
+                        <tr>
+                            <td class="rank">7</td>
+                            <td>ScoreMaster</td>
+                            <td>7,320</td>
+                            <td>7,120</td>
+                        </tr>
+                        <tr>
+                            <td class="rank">8</td>
+                            <td>FootballStar</td>
+                            <td>6,980</td>
+                            <td>6,870</td>
+                        </tr>
+                        <tr>
+                            <td class="rank">9</td>
+                            <td>GoalGetter</td>
+                            <td>6,750</td>
+                            <td>6,540</td>
+                        </tr>
+                        <tr>
+                            <td class="rank">10</td>
+                            <td>KickChampion</td>
+                            <td>6,520</td>
+                            <td>6,320</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Account Section -->
+        <section id="account" class="section">
+            <div class="account-container">
+                <div class="auth-forms" id="login-form">
+                    <h2 class="form-title">Login to Your Account</h2>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label class="form-label">Username</label>
+                            <input type="text" class="form-input" placeholder="Enter your username" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-input" placeholder="Enter your password" required>
+                        </div>
+                        <button type="submit" class="form-submit">Login</button>
+                    </form>
+                    <p class="form-footer">Don't have an account? <a href="#" class="form-link" id="show-register">Register here</a></p>
+                </div>
+                
+                <div class="auth-forms" id="register-form" style="display: none;">
+                    <h2 class="form-title">Create New Account</h2>
+                    <form id="registerForm">
+                        <div class="form-group">
+                            <label class="form-label">Username</label>
+                            <input type="text" class="form-input" placeholder="Choose a username" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-input" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-input" placeholder="Create a password" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Confirm Password</label>
+                            <input type="password" class="form-input" placeholder="Confirm your password" required>
+                        </div>
+                        <button type="submit" class="form-submit">Register</button>
+                    </form>
+                    <p class="form-footer">Already have an account? <a href="#" class="form-link" id="show-login">Login here</a></p>
+                </div>
+                
+                <div class="profile-container" id="profile-container" style="display: none;">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="profile-info">
+                            <h2 id="profile-username">Username</h2>
+                            <p>Member since: <span id="profile-join-date">Jan 2023</span></p>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-stats">
+                        <div class="stat-card">
+                            <div class="stat-value" id="profile-coins">1,250</div>
+                            <div class="stat-label">Coins</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="profile-games">48</div>
+                            <div class="stat-label">Games Played</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="profile-highscore">9,230</div>
+                            <div class="stat-label">High Score</div>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-actions">
+                        <button class="btn btn-primary">Play Game</button>
+                        <button class="btn btn-secondary" id="logout-btn">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Penalty Game Section -->
+        <section id="penalty" class="section">
+            <div class="game-header">
+                <h2 class="section-title">Penalty Shootout</h2>
+                <p class="section-subtitle">Score as many penalties as you can to earn coins and climb the leaderboards!</p>
+            </div>
+            
+            <div class="game-container">
+                <div class="game-ui">
+                    <div class="score-display">
+                        <div class="score-card">
+                            <h3>Score</h3>
+                            <p id="game-score">0</p>
+                        </div>
+                        <div class="score-card">
+                            <h3>Attempts</h3>
+                            <p id="game-attempts">0/5</p>
+                        </div>
+                        <div class="score-card">
+                            <h3>Coins</h3>
+                            <p id="game-coins">0</p>
+                        </div>
+                    </div>
+                    
+                    <div class="game-controls">
+                        <button id="start-game" class="btn btn-primary">Start Game</button>
+                        <button id="kick-btn" class="btn btn-secondary" disabled>Kick!</button>
+                    </div>
+                </div>
+                
+                <div class="game-canvas-container">
+                    <canvas id="game-canvas" width="800" height="500"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">FootballX</div>
+                <p class="footer-desc">The ultimate football gaming experience with multiple games, leaderboards, and rewards.</p>
+                
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-discord"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#games">Games</a></li>
+                    <li><a href="#blog">News</a></li>
+                    <li><a href="#leaderboards">Leaderboards</a></li>
+                    <li><a href="#account">My Account</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-heading">Games</h3>
+                <ul>
+                    <li><a href="#penalty">Penalty Shootout</a></li>
+                    <li><a href="#">eFootball Challenge</a></li>
+                    <li><a href="#">World Cup 2026</a></li>
+                    <li><a href="#">Skills Challenge</a></li>
+                    <li><a href="#">More Games</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-heading">Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2023 FootballX. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/router.js"></script>
+    <script src="js/user.js"></script>
+    <script src="js/games.js"></script>
+    <script src="js/blog.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
